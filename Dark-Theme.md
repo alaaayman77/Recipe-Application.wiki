@@ -1,0 +1,5 @@
+![homedark](https://github.com/alaaayman77/Recipe-Application/assets/146343095/32c6b510-573d-45ed-9d34-30b20011fdfe)
+![favoritedark](https://github.com/alaaayman77/Recipe-Application/assets/146343095/0e67db2b-7709-4802-a74d-f4a8649a4520)
+![profileDark](https://github.com/alaaayman77/Recipe-Application/assets/146343095/2db54753-c91c-4fe0-95e9-d33fac8e8f72)
+![settingdark](https://github.com/alaaayman77/Recipe-Application/assets/146343095/b299c192-ff64-4dca-a20c-a9ea980f2fde)
+![detailsdark](https://github.com/alaaayman77/Recipe-Application/assets/146343095/59c83b6f-ee71-4ac0-844b-8d8b44f64dd4)
